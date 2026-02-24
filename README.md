@@ -8,7 +8,7 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Live Site URL: [Add live site URL here](https://cyberscythe1.github.io/qr-code-component-main/)
+- Live Site URL: [BLog Preview Card](https://cyberscythe1.github.io/blog-preview-card-main/)
 
 
 ### Built with
@@ -19,5 +19,5 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
+- Website - [King Prithvi](https://www.your-site.com)
 - Frontend Mentor - [@CyberScythe1](https://www.frontendmentor.io/profile/CyberScythe1)
